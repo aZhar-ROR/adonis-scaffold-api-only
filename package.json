@@ -1,0 +1,54 @@
+{
+  "name": "adonis-scaffold-api-only",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#controllers/*": "./app/controllers/*.js",
+    "#models/*": "./app/models/*.js",
+    "#middleware/*": "./app/middleware/*.js",
+    "#validators/*": "./validators/*.js",
+    "#exceptions/*": "./app/exceptions/*.js",
+    "#start/*": "./start/*.js",
+    "#config/*": "./config/*.js"
+  },
+  "scripts": {
+    "start": "node bin/server.js",
+    "build": "node ace build",
+    "dev": "node ace serve --hmr",
+    "test": "node ace test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@adonisjs/auth": "latest",
+    "@adonisjs/core": "latest",
+    "@adonisjs/cors": "latest",
+    "@adonisjs/lucid": "latest",
+    "@adonisjs/shield": "latest",
+    "@vinejs/vine": "latest",
+    "luxon": "^3.5.0",
+    "pg": "^8.13.1",
+    "reflect-metadata": "^0.2.2"
+  },
+  "devDependencies": {
+    "@adonisjs/assembler": "latest",
+    "@adonisjs/eslint-config": "latest",
+    "@adonisjs/prettier-config": "latest",
+    "@adonisjs/tsconfig": "latest",
+    "@japa/assert": "latest",
+    "@japa/runner": "latest",
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^22.10.1",
+    "eslint": "^9.17.0",
+    "hot-hook": "^0.4.0",
+    "prettier": "^3.4.2",
+    "ts-node-maintained": "^10.9.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  }
+}
